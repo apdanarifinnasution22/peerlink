@@ -1,0 +1,23 @@
+package com.kelompok2.peerlink.network;
+
+public enum MessageType {
+
+    CHAT,
+
+LOGIN,
+LOGOUT,
+
+SEARCH_REQUEST,
+SEARCH_RESPONSE,
+
+DOWNLOAD_REQUEST,
+DOWNLOAD_RESPONSE,
+
+FILE_LIST,
+FILE_REMOVE,
+
+PEER_LIST,
+
+SYSTEM
+
+}
